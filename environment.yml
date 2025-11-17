@@ -1,0 +1,21 @@
+name: plateaware
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  - pytorch
+  - torchvision
+  - cudatoolkit
+  - pandas
+  - numpy
+  - scikit-learn
+  - statsmodels
+  - tifffile
+  - seaborn
+  - matplotlib
+  - umap-learn
+  - pillow
+  - pip
+  - pip:
+      - streamlit

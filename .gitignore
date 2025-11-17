@@ -1,0 +1,10 @@
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# Huge microscopy data (never upload)
+*.tif
+*.tiff
+
+outputs/patches_demo/*.npy

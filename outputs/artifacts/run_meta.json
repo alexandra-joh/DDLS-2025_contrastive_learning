@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-11-10T23:14:23.878255",
+  "data_root": "/data/smb_share/CELL_PROFILING/research/Diana/Pfizer_Analysis/Max_proj",
+  "out_root": "/home/alex/PycharmProjects/Batch_correction/DDLS-2025_contrastive_learning/outputs",
+  "patch_dir": "/home/alex/PycharmProjects/Batch_correction/DDLS-2025_contrastive_learning/outputs/patches_demo",
+  "artifacts_dir": "/home/alex/PycharmProjects/Batch_correction/DDLS-2025_contrastive_learning/outputs/artifacts",
+  "model_dir": "/home/alex/PycharmProjects/Batch_correction/DDLS-2025_contrastive_learning/outputs/model",
+  "patch_size": 128,
+  "patches_per_fov": 4,
+  "n_fovs_per_row_batch_plate": 2,
+  "seed": 42,
+  "device": "cuda"
+}

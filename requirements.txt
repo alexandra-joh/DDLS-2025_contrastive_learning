@@ -1,0 +1,11 @@
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+statsmodels
+tifffile
+seaborn
+matplotlib
+umap-learn
+streamlit
